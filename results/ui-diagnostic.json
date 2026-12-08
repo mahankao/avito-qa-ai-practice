@@ -1,0 +1,12 @@
+{
+  "runner": "Playwright",
+  "started_at": "2026-12-08T16:35:47.149Z",
+  "results": [
+    {
+      "test": "шестой просмотр вытесняет первый, порядок зависит от просмотра",
+      "status": "passed",
+      "duration_ms": 3587,
+      "retry": 0
+    }
+  ]
+}

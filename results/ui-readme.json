@@ -1,0 +1,34 @@
+{
+  "runner": "Playwright",
+  "started_at": "2026-12-08T16:42:53.272Z",
+  "results": [
+    {
+      "test": "пустая история гостя: заглушка и недоступные кнопки",
+      "status": "failed",
+      "duration_ms": 11019,
+      "retry": 0,
+      "control": "recently-viewed-sort-button",
+      "expected": "disabled",
+      "actual": "enabled",
+      "bug": "RV-B01"
+    },
+    {
+      "test": "просмотр гостем попадает в историю и позволяет вернуться в карточку",
+      "status": "passed",
+      "duration_ms": 1615,
+      "retry": 0
+    },
+    {
+      "test": "шестой просмотр вытесняет первый, порядок зависит от просмотра",
+      "status": "passed",
+      "duration_ms": 3595,
+      "retry": 0
+    },
+    {
+      "test": "очистка гостевой истории без подтверждения оставляет заглушку",
+      "status": "passed",
+      "duration_ms": 1607,
+      "retry": 0
+    }
+  ]
+}

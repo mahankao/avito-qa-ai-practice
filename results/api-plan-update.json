@@ -1,0 +1,42 @@
+{
+  "runner": "go test",
+  "started_at": "2026-12-08T19:48:13.7998159+03:00",
+  "results": [
+    {
+      "test": "TestRecentlyViewedUnauthorized/missing_token/GET",
+      "status": "pass",
+      "elapsed_s": 0.31
+    },
+    {
+      "test": "TestRecentlyViewedUnauthorized/missing_token/POST",
+      "status": "pass",
+      "elapsed_s": 0.04
+    },
+    {
+      "test": "TestRecentlyViewedUnauthorized/missing_token/DELETE",
+      "status": "pass",
+      "elapsed_s": 0.27
+    },
+    {
+      "test": "TestRecentlyViewedUnauthorized/invalid_token/GET",
+      "status": "pass",
+      "elapsed_s": 0.21
+    },
+    {
+      "test": "TestRecentlyViewedUnauthorized/invalid_token/POST",
+      "status": "pass",
+      "elapsed_s": 0.25
+    },
+    {
+      "test": "TestRecentlyViewedUnauthorized/invalid_token/DELETE",
+      "status": "pass",
+      "elapsed_s": 0.25
+    },
+    {
+      "test": "TestRecentlyViewedLifecycle",
+      "status": "skip",
+      "elapsed_s": 0
+    }
+  ],
+  "package_status": "pass"
+}

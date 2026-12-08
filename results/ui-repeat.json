@@ -1,0 +1,62 @@
+{
+  "runner": "Playwright",
+  "started_at": "2026-12-08T16:36:17.144Z",
+  "results": [
+    {
+      "test": "пустая история гостя: заглушка и недоступные кнопки",
+      "status": "failed",
+      "duration_ms": 11105,
+      "retry": 0,
+      "control": "recently-viewed-sort-button",
+      "expected": "disabled",
+      "actual": "enabled",
+      "bug": "RV-B01"
+    },
+    {
+      "test": "просмотр гостем попадает в историю и позволяет вернуться в карточку",
+      "status": "passed",
+      "duration_ms": 1701,
+      "retry": 0
+    },
+    {
+      "test": "шестой просмотр вытесняет первый, порядок зависит от просмотра",
+      "status": "passed",
+      "duration_ms": 5114,
+      "retry": 0
+    },
+    {
+      "test": "очистка гостевой истории без подтверждения оставляет заглушку",
+      "status": "passed",
+      "duration_ms": 1627,
+      "retry": 0
+    },
+    {
+      "test": "пустая история гостя: заглушка и недоступные кнопки",
+      "status": "failed",
+      "duration_ms": 11192,
+      "retry": 0,
+      "control": "recently-viewed-sort-button",
+      "expected": "disabled",
+      "actual": "enabled",
+      "bug": "RV-B01"
+    },
+    {
+      "test": "просмотр гостем попадает в историю и позволяет вернуться в карточку",
+      "status": "passed",
+      "duration_ms": 1728,
+      "retry": 0
+    },
+    {
+      "test": "шестой просмотр вытесняет первый, порядок зависит от просмотра",
+      "status": "passed",
+      "duration_ms": 3265,
+      "retry": 0
+    },
+    {
+      "test": "очистка гостевой истории без подтверждения оставляет заглушку",
+      "status": "passed",
+      "duration_ms": 1667,
+      "retry": 0
+    }
+  ]
+}

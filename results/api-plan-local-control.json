@@ -1,0 +1,14 @@
+{
+  "correct": {
+    "go_exit": 0,
+    "assertion": null
+  },
+  "extra-entry": {
+    "go_exit": 1,
+    "assertion": "The first view must produce exactly one entry"
+  },
+  "nonempty-baseline": {
+    "go_exit": 1,
+    "assertion": "History must be empty before recording the first view"
+  }
+}
